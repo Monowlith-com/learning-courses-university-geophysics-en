@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Temperature gradient in a depth profile</title>
+<desc id="desc">Two measurements 20 m apart give a depth gradient of +0.030 K/m; the elevation gradient has the opposite sign.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<text x="480.00" y="53.00" font-family="Arial, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#203249" >Temperature gradient in a depth profile</text>
+<line x1="145.00" y1="112.00" x2="145.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="145.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >0</text>
+<line x1="332.50" y1="112.00" x2="332.50" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="332.50" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >5</text>
+<line x1="520.00" y1="112.00" x2="520.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="520.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >10</text>
+<line x1="707.50" y1="112.00" x2="707.50" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="707.50" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >15</text>
+<line x1="895.00" y1="112.00" x2="895.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="895.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >20</text>
+<line x1="145.00" y1="434.00" x2="895.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="440.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >11.8</text>
+<line x1="145.00" y1="369.60" x2="895.00" y2="369.60" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="375.60" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >12</text>
+<line x1="145.00" y1="305.20" x2="895.00" y2="305.20" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="311.20" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >12.2</text>
+<line x1="145.00" y1="240.80" x2="895.00" y2="240.80" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="246.80" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >12.4</text>
+<line x1="145.00" y1="176.40" x2="895.00" y2="176.40" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="182.40" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >12.6</text>
+<line x1="145.00" y1="112.00" x2="895.00" y2="112.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="118.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >12.8</text>
+<line x1="145.00" y1="112.00" x2="145.00" y2="434.00" stroke="#203249" stroke-width="2"/>
+<line x1="145.00" y1="434.00" x2="895.00" y2="434.00" stroke="#203249" stroke-width="2"/>
+<text x="520.00" y="496.00" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#203249" >Relative depth (m)</text>
+<text x="33.00" y="273.00" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#203249" transform="rotate(-90 33 273.0)">Temperature (°C)</text>
+<polyline points="145.00,369.60 895.00,176.40" fill="none" stroke="#176b91" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="145.00" cy="369.60" r="5" fill="#176b91" stroke="#fff" stroke-width="1"/>
+<circle cx="895.00" cy="176.40" r="5" fill="#176b91" stroke="#fff" stroke-width="1"/>
+<line x1="150.00" y1="78.00" x2="173.00" y2="78.00" stroke="#176b91" stroke-width="4"/>
+<text x="180.00" y="83.00" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#203249" >Measurements</text>
+<text x="480.00" y="566.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#53677a" >ΔT = 0.6 K; depth interval = 20 m</text>
+</svg>

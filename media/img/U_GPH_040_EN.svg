@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Array geometry and travel-time delay</title>
+<desc id="desc">At a slowness of 0.10 s/km, a 6 km baseline parallel to propagation gives a 0.60 s delay; a perpendicular baseline gives zero.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<text x="480.00" y="53.00" font-family="Arial, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#203249" >Array geometry and travel-time delay</text>
+<line x1="300.00" y1="410.00" x2="605.00" y2="410.00" stroke="#176b91" stroke-width="4"/>
+<line x1="300.00" y1="410.00" x2="300.00" y2="105.00" stroke="#16766c" stroke-width="4"/>
+<line x1="365.00" y1="225.00" x2="690.00" y2="225.00" stroke="#a34e19" stroke-width="4"/>
+<polygon points="690.00,225.00 678.72,231.46 678.72,218.54" fill="#a34e19"/>
+<text x="530.00" y="208.00" font-family="Arial, sans-serif" font-size="22" font-weight="600" text-anchor="middle" fill="#a34e19" >Propagation</text>
+<circle cx="300.00" cy="410.00" r="12" fill="#203249" stroke="white" stroke-width="2"/>
+<circle cx="605.00" cy="410.00" r="12" fill="#203249" stroke="white" stroke-width="2"/>
+<circle cx="300.00" cy="105.00" r="12" fill="#203249" stroke="white" stroke-width="2"/>
+<text x="505.00" y="446.00" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#203249" >6 km: Δt = 0.60 s</text>
+<text x="277.00" y="265.00" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="end" fill="#16766c" >Δt = 0</text>
+<text x="300.00" y="85.00" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#203249" >Cross-line receiver</text>
+<text x="605.00" y="390.00" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#203249" >In-line receiver</text>
+<text x="480.00" y="566.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#53677a" >Plane wave; baselines shown at equal length</text>
+</svg>

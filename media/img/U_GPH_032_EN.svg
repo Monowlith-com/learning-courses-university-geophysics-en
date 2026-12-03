@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Bridging paths based on prior knowledge</title>
+<desc id="desc">The two illustrative bridging paths assume different prior knowledge: physics requires more geoscience practice, whereas geology requires more mathematics and inversion.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<text x="480.00" y="53.00" font-family="Arial, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#203249" >Bridging paths based on prior knowledge</text>
+<rect x="42.00" y="145.00" width="254.00" height="137.00" rx="10" fill="#e6eef4" stroke="#176b91" stroke-width="2"/>
+<text x="169.00" y="181.00" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#203249" >Physics / strong numerics</text>
+<text x="169.00" y="236.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >Limited geoscience</text>
+<text x="169.00" y="259.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >practice</text>
+<line x1="303.00" y1="213.00" x2="345.00" y2="213.00" stroke="#53677a" stroke-width="3"/>
+<polygon points="345.00,213.00 333.72,219.46 333.72,206.54" fill="#53677a"/>
+<rect x="352.00" y="145.00" width="254.00" height="137.00" rx="10" fill="#e6eef4" stroke="#176b91" stroke-width="2"/>
+<text x="479.00" y="181.00" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#203249" >Geoscience foundations</text>
+<text x="479.00" y="236.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >Earth structure,</text>
+<text x="479.00" y="259.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >seismology, surveys</text>
+<line x1="613.00" y1="213.00" x2="655.00" y2="213.00" stroke="#53677a" stroke-width="3"/>
+<polygon points="655.00,213.00 643.72,219.46 643.72,206.54" fill="#53677a"/>
+<rect x="662.00" y="145.00" width="254.00" height="137.00" rx="10" fill="#e6eef4" stroke="#176b91" stroke-width="2"/>
+<text x="789.00" y="181.00" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#203249" >Refraction project</text>
+<text x="789.00" y="236.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >Test non-uniqueness</text>
+<rect x="42.00" y="335.00" width="254.00" height="137.00" rx="10" fill="#e8f2ed" stroke="#16766c" stroke-width="2"/>
+<text x="169.00" y="371.00" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#203249" >Geology background</text>
+<text x="169.00" y="426.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >Limited mathematics</text>
+<line x1="303.00" y1="403.00" x2="345.00" y2="403.00" stroke="#53677a" stroke-width="3"/>
+<polygon points="345.00,403.00 333.72,409.46 333.72,396.54" fill="#53677a"/>
+<rect x="352.00" y="335.00" width="254.00" height="137.00" rx="10" fill="#e8f2ed" stroke="#16766c" stroke-width="2"/>
+<text x="479.00" y="371.00" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#203249" >Mathematics and numerics</text>
+<text x="479.00" y="426.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >Foundations and data</text>
+<text x="479.00" y="449.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >methods</text>
+<line x1="613.00" y1="403.00" x2="655.00" y2="403.00" stroke="#53677a" stroke-width="3"/>
+<polygon points="655.00,403.00 643.72,409.46 643.72,396.54" fill="#53677a"/>
+<rect x="662.00" y="335.00" width="254.00" height="137.00" rx="10" fill="#e8f2ed" stroke="#16766c" stroke-width="2"/>
+<text x="789.00" y="371.00" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#203249" >Inverse methods</text>
+<text x="789.00" y="426.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >Review before advanced</text>
+<text x="789.00" y="449.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >work</text>
+<text x="480.00" y="566.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#53677a" >Diagnostic guidance, not a formal admission decision</text>
+</svg>

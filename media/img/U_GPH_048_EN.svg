@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Same external gravity, different interior models</title>
+<desc id="desc">Two schematic interior models can have the same radius and GM if a larger dense core is offset by a lower mantle density. Seismic data help distinguish them.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<text x="480.00" y="53.00" font-family="Arial, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#203249" >Same external gravity, different interior models</text>
+<circle cx="260.00" cy="284.00" r="140" fill="#e1ba7d" stroke="#203249" stroke-width="2"/>
+<circle cx="260.00" cy="284.00" r="55" fill="#53677a" stroke="#203249" stroke-width="2"/>
+<text x="260.00" y="470.00" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#203249" >Smaller dense core</text>
+<text x="260.00" y="494.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >Denser mantle</text>
+<circle cx="700.00" cy="284.00" r="140" fill="#e8d8ba" stroke="#203249" stroke-width="2"/>
+<circle cx="700.00" cy="284.00" r="88" fill="#53677a" stroke="#203249" stroke-width="2"/>
+<text x="700.00" y="470.00" font-family="Arial, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#203249" >Larger dense core</text>
+<text x="700.00" y="494.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >Less dense mantle</text>
+<text x="480.00" y="284.00" font-family="Arial, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#203249" >GM = GM</text>
+<text x="480.00" y="119.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#53677a" >Schematic, not to scale</text>
+<text x="480.00" y="566.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#53677a" >g = 3.71 m/s²; R = 3390 km; GM ≈ 4.26 × 10¹³ m³/s²</text>
+</svg>

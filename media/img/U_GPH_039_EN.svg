@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Phase shift and half-period</title>
+<desc id="desc">70 ms exceeds half a period at 10 Hz (50 ms), but not at 3 Hz (about 167 ms). Low frequencies can reduce cycle skipping.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<text x="480.00" y="53.00" font-family="Arial, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#203249" >Phase shift and half-period</text>
+<line x1="320.00" y1="113.00" x2="320.00" y2="448.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="320.00" y="473.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#203249" >0</text>
+<line x1="462.50" y1="113.00" x2="462.50" y2="448.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="462.50" y="473.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#203249" >45</text>
+<line x1="605.00" y1="113.00" x2="605.00" y2="448.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="605.00" y="473.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#203249" >90</text>
+<line x1="747.50" y1="113.00" x2="747.50" y2="448.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="747.50" y="473.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#203249" >135</text>
+<line x1="890.00" y1="113.00" x2="890.00" y2="448.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="890.00" y="473.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#203249" >180</text>
+<line x1="320.00" y1="112.00" x2="320.00" y2="448.00" stroke="#203249" stroke-width="2"/>
+<text x="306.00" y="178.05" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >½ period at 10 Hz</text>
+<rect x="320.00" y="152.55" width="158.33" height="45.00" rx="3" fill="#176b91" stroke="none" stroke-width="1"/>
+<text x="468.33" y="181.05" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="end" fill="#fff" >50</text>
+<text x="306.00" y="281.05" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >Starting-model shift</text>
+<rect x="320.00" y="255.55" width="221.67" height="45.00" rx="3" fill="#a34e19" stroke="none" stroke-width="1"/>
+<text x="531.67" y="284.05" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="end" fill="#fff" >70</text>
+<text x="306.00" y="384.05" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >½ period at 3 Hz</text>
+<rect x="320.00" y="358.55" width="527.78" height="45.00" rx="3" fill="#16766c" stroke="none" stroke-width="1"/>
+<text x="837.78" y="387.05" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="end" fill="#fff" >166.6667</text>
+<text x="605.00" y="507.00" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#203249" >Time (ms)</text>
+<text x="480.00" y="566.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#53677a" >Condition: reliable low-frequency data</text>
+</svg>

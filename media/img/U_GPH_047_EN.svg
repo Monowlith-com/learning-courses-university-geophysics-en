@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Correlation changes uncertainty of the difference</title>
+<desc id="desc">For readings of 100 ± 4 and 90 ± 4 Ω m, the difference is 10 Ω m; standard uncertainty falls from 5.66 to 2.83 Ω m at correlation 0.75.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<text x="480.00" y="53.00" font-family="Arial, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#203249" >Correlation changes uncertainty of the difference</text>
+<line x1="310.00" y1="130.00" x2="310.00" y2="440.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="310.00" y="466.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >0</text>
+<line x1="455.00" y1="130.00" x2="455.00" y2="440.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="455.00" y="466.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >5</text>
+<line x1="600.00" y1="130.00" x2="600.00" y2="440.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="600.00" y="466.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >10</text>
+<line x1="745.00" y1="130.00" x2="745.00" y2="440.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="745.00" y="466.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >15</text>
+<line x1="890.00" y1="130.00" x2="890.00" y2="440.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="890.00" y="466.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >20</text>
+<text x="298.00" y="202.50" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#203249" >Independent errors</text>
+<line x1="435.95" y1="197.50" x2="764.05" y2="197.50" stroke="#176b91" stroke-width="4"/>
+<line x1="435.95" y1="184.50" x2="435.95" y2="210.50" stroke="#176b91" stroke-width="3"/>
+<line x1="764.05" y1="184.50" x2="764.05" y2="210.50" stroke="#176b91" stroke-width="3"/>
+<circle cx="600.00" cy="197.50" r="7" fill="#176b91" stroke="#fff" stroke-width="1"/>
+<text x="600.00" y="174.50" font-family="Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#176b91" >10 ± 5.6569</text>
+<text x="298.00" y="337.50" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#203249" >Correlation 0.75</text>
+<line x1="517.98" y1="332.50" x2="682.02" y2="332.50" stroke="#a34e19" stroke-width="4"/>
+<line x1="517.98" y1="319.50" x2="517.98" y2="345.50" stroke="#a34e19" stroke-width="3"/>
+<line x1="682.02" y1="319.50" x2="682.02" y2="345.50" stroke="#a34e19" stroke-width="3"/>
+<circle cx="600.00" cy="332.50" r="7" fill="#a34e19" stroke="#fff" stroke-width="1"/>
+<text x="600.00" y="309.50" font-family="Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#a34e19" >10 ± 2.8284</text>
+<line x1="310.00" y1="440.00" x2="890.00" y2="440.00" stroke="#203249" stroke-width="2"/>
+<text x="600.00" y="502.00" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#203249" >Resistivity difference (Ω m)</text>
+<text x="480.00" y="566.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#53677a" >σΔ² = σ₁² + σ₂² − 2rσ₁σ₂</text>
+</svg>

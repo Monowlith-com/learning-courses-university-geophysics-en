@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Metric distance in local coordinates</title>
+<desc id="desc">The two points differ by 60 m eastward and 80 m northward. Their planar distance is 100 m.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<text x="480.00" y="53.00" font-family="Arial, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#203249" >Metric distance in local coordinates</text>
+<line x1="260.00" y1="435.00" x2="560.00" y2="435.00" stroke="#176b91" stroke-width="5"/>
+<line x1="560.00" y1="435.00" x2="560.00" y2="95.00" stroke="#16766c" stroke-width="5"/>
+<line x1="260.00" y1="435.00" x2="560.00" y2="95.00" stroke="#a34e19" stroke-width="5"/>
+<rect x="535.00" y="410.00" width="25.00" height="25.00" rx="0" fill="none" stroke="#203249" stroke-width="2"/>
+<text x="410.00" y="472.00" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="middle" fill="#203249" >60 m east</text>
+<text x="585.00" y="268.00" font-family="Arial, sans-serif" font-size="22" font-weight="400" text-anchor="start" fill="#203249" >80 m north</text>
+<text x="380.00" y="235.00" font-family="Arial, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#a34e19" >100 m</text>
+<circle cx="260.00" cy="435.00" r="6" fill="#176b91" stroke="none" stroke-width="1"/>
+<circle cx="560.00" cy="95.00" r="6" fill="#176b91" stroke="none" stroke-width="1"/>
+<text x="480.00" y="566.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#53677a" >Same metric reference system; perpendicular axes</text>
+</svg>

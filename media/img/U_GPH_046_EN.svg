@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Point-scatterer hyperbola before migration</title>
+<desc id="desc">A point scatterer at 500 m depth and 2000 m/s produces a hyperbolic travel-time curve with an apex at 0.5 s.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<text x="480.00" y="53.00" font-family="Arial, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#203249" >Point-scatterer hyperbola before migration</text>
+<line x1="145.00" y1="112.00" x2="145.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="145.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >-1000</text>
+<line x1="332.50" y1="112.00" x2="332.50" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="332.50" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >-500</text>
+<line x1="520.00" y1="112.00" x2="520.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="520.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >0</text>
+<line x1="707.50" y1="112.00" x2="707.50" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="707.50" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >500</text>
+<line x1="895.00" y1="112.00" x2="895.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="895.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >1000</text>
+<line x1="145.00" y1="112.00" x2="895.00" y2="112.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="118.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >0.4</text>
+<line x1="145.00" y1="192.50" x2="895.00" y2="192.50" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="198.50" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >0.6</text>
+<line x1="145.00" y1="273.00" x2="895.00" y2="273.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="279.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >0.8</text>
+<line x1="145.00" y1="353.50" x2="895.00" y2="353.50" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="359.50" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >1</text>
+<line x1="145.00" y1="434.00" x2="895.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="440.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >1.2</text>
+<line x1="145.00" y1="112.00" x2="145.00" y2="434.00" stroke="#203249" stroke-width="2"/>
+<line x1="145.00" y1="434.00" x2="895.00" y2="434.00" stroke="#203249" stroke-width="2"/>
+<text x="520.00" y="496.00" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#203249" >Position relative to scatterer (m)</text>
+<text x="33.00" y="273.00" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#203249" transform="rotate(-90 33 273.0)">Two-way travel time (s)</text>
+<polyline points="145.00,401.01 154.38,392.03 163.75,383.10 173.12,374.22 182.50,365.40 191.88,356.63 201.25,347.93 210.62,339.29 220.00,330.72 229.38,322.22 238.75,313.81 248.12,305.48 257.50,297.24 266.88,289.11 276.25,281.07 285.62,273.16 295.00,265.36 304.38,257.70 313.75,250.18 323.12,242.81 332.50,235.61 341.88,228.59 351.25,221.75 360.62,215.13 370.00,208.73 379.38,202.56 388.75,196.66 398.12,191.03 407.50,185.70 416.88,180.68 426.25,176.00 435.62,171.69 445.00,167.75 454.38,164.22 463.75,161.11 473.12,158.44 482.50,156.24 491.88,154.50 501.25,153.25 510.62,152.50 520.00,152.25 529.38,152.50 538.75,153.25 548.12,154.50 557.50,156.24 566.88,158.44 576.25,161.11 585.62,164.22 595.00,167.75 604.38,171.69 613.75,176.00 623.12,180.68 632.50,185.70 641.88,191.03 651.25,196.66 660.62,202.56 670.00,208.73 679.38,215.13 688.75,221.75 698.12,228.59 707.50,235.61 716.88,242.81 726.25,250.18 735.62,257.70 745.00,265.36 754.38,273.16 763.75,281.07 773.12,289.11 782.50,297.24 791.88,305.48 801.25,313.81 810.62,322.22 820.00,330.72 829.38,339.29 838.75,347.93 848.12,356.63 857.50,365.40 866.88,374.22 876.25,383.10 885.62,392.03 895.00,401.01" fill="none" stroke="#176b91" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="150.00" y1="78.00" x2="173.00" y2="78.00" stroke="#176b91" stroke-width="4"/>
+<text x="180.00" y="83.00" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#203249" >z = 500 m; v = 2000 m/s</text>
+<circle cx="520.00" cy="152.25" r="5" fill="#a34e19" stroke="#fff" stroke-width="1"/>
+<line x1="525.00" y1="78.00" x2="548.00" y2="78.00" stroke="#a34e19" stroke-width="4"/>
+<text x="555.00" y="83.00" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#203249" >Apex: 0.5 s</text>
+<text x="480.00" y="566.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#53677a" >Zero-offset approximation; migration focuses the energy</text>
+</svg>

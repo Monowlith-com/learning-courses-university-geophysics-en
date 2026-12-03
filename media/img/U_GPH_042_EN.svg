@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Magnetotellurics: apparent resistivity</title>
+<desc id="desc">The impedance of 0.0281 Ω at 1 Hz gives an apparent resistivity of about 100 Ω m under the stated H-field convention.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<text x="480.00" y="53.00" font-family="Arial, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#203249" >Magnetotellurics: apparent resistivity</text>
+<rect x="50.00" y="108.00" width="350.00" height="112.00" rx="10" fill="#e6eef4" stroke="#176b91" stroke-width="2"/>
+<text x="225.00" y="143.00" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#203249" >E and H fields</text>
+<text x="225.00" y="182.00" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#203249" >Z = Ex / Hy</text>
+<line x1="409.00" y1="164.00" x2="590.00" y2="286.00" stroke="#53677a" stroke-width="3"/>
+<polygon points="590.00,286.00 577.03,285.05 584.26,274.34" fill="#53677a"/>
+<rect x="50.00" y="241.00" width="350.00" height="112.00" rx="10" fill="#e6eef4" stroke="#176b91" stroke-width="2"/>
+<text x="225.00" y="276.00" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#203249" >Impedance magnitude</text>
+<text x="225.00" y="315.00" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#203249" >|Z| = 0.0281 Ω</text>
+<line x1="409.00" y1="297.00" x2="590.00" y2="286.00" stroke="#53677a" stroke-width="3"/>
+<polygon points="590.00,286.00 579.13,293.13 578.35,280.24" fill="#53677a"/>
+<rect x="50.00" y="374.00" width="350.00" height="112.00" rx="10" fill="#e6eef4" stroke="#176b91" stroke-width="2"/>
+<text x="225.00" y="409.00" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#203249" >Frequency</text>
+<text x="225.00" y="448.00" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#203249" >f = 1 Hz</text>
+<line x1="409.00" y1="430.00" x2="590.00" y2="286.00" stroke="#53677a" stroke-width="3"/>
+<polygon points="590.00,286.00 585.19,298.08 577.15,287.97" fill="#53677a"/>
+<rect x="600.00" y="214.00" width="310.00" height="145.00" rx="12" fill="#e3f2ed" stroke="#16766c" stroke-width="2"/>
+<text x="755.00" y="248.00" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#203249" >Apparent resistivity</text>
+<text x="755.00" y="308.00" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#203249" >ρa ≈ 100 Ω m</text>
+<text x="480.00" y="566.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#53677a" >ρa = |Z|²/(μ₀ω); check phase separately</text>
+</svg>

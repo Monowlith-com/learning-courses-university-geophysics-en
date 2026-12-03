@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Péclet number at two flow velocities</title>
+<desc id="desc">For L = 100 m and κ = 10⁻⁶ m²/s, Pe = 1 at U = 10⁻⁸ m/s and Pe = 10 at ten times the velocity.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<text x="480.00" y="53.00" font-family="Arial, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#203249" >Péclet number at two flow velocities</text>
+<line x1="320.00" y1="113.00" x2="320.00" y2="448.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="320.00" y="473.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#203249" >0</text>
+<line x1="462.50" y1="113.00" x2="462.50" y2="448.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="462.50" y="473.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#203249" >2.75</text>
+<line x1="605.00" y1="113.00" x2="605.00" y2="448.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="605.00" y="473.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#203249" >5.5</text>
+<line x1="747.50" y1="113.00" x2="747.50" y2="448.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="747.50" y="473.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#203249" >8.25</text>
+<line x1="890.00" y1="113.00" x2="890.00" y2="448.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="890.00" y="473.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#203249" >11</text>
+<line x1="320.00" y1="112.00" x2="320.00" y2="448.00" stroke="#203249" stroke-width="2"/>
+<text x="306.00" y="196.07" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >U = 10⁻⁸ m/s</text>
+<rect x="320.00" y="170.57" width="51.82" height="45.00" rx="3" fill="#176b91" stroke="none" stroke-width="1"/>
+<text x="381.82" y="199.07" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="start" fill="#203249" >1</text>
+<text x="306.00" y="350.58" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >U = 10⁻⁷ m/s</text>
+<rect x="320.00" y="325.08" width="518.18" height="45.00" rx="3" fill="#a34e19" stroke="none" stroke-width="1"/>
+<text x="828.18" y="353.58" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="end" fill="#fff" >10</text>
+<text x="605.00" y="507.00" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#203249" >Péclet number Pe</text>
+<text x="480.00" y="566.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#53677a" >Pe = UL/κ = diffusion time / advection time</text>
+</svg>

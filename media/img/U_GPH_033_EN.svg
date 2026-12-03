@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Apparent and true dip</title>
+<desc id="desc">At a true dip of 45° and a profile angle of 30° to strike, apparent dip is 26.6°. Only the perpendicular profile shows the true value.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<text x="480.00" y="53.00" font-family="Arial, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#203249" >Apparent and true dip</text>
+<line x1="145.00" y1="112.00" x2="145.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="145.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >0</text>
+<line x1="332.50" y1="112.00" x2="332.50" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="332.50" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >22.5</text>
+<line x1="520.00" y1="112.00" x2="520.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="520.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >45</text>
+<line x1="707.50" y1="112.00" x2="707.50" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="707.50" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >67.5</text>
+<line x1="895.00" y1="112.00" x2="895.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="895.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >90</text>
+<line x1="145.00" y1="434.00" x2="895.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="440.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >0</text>
+<line x1="145.00" y1="353.50" x2="895.00" y2="353.50" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="359.50" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >11.25</text>
+<line x1="145.00" y1="273.00" x2="895.00" y2="273.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="279.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >22.5</text>
+<line x1="145.00" y1="192.50" x2="895.00" y2="192.50" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="198.50" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >33.75</text>
+<line x1="145.00" y1="112.00" x2="895.00" y2="112.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="118.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >45</text>
+<line x1="145.00" y1="112.00" x2="145.00" y2="434.00" stroke="#203249" stroke-width="2"/>
+<line x1="145.00" y1="434.00" x2="895.00" y2="434.00" stroke="#203249" stroke-width="2"/>
+<text x="520.00" y="496.00" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#203249" >Profile angle to strike (°)</text>
+<text x="33.00" y="273.00" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#203249" transform="rotate(-90 33 273.0)">Apparent dip (°)</text>
+<polyline points="145.00,434.00 170.00,412.56 195.00,391.30 220.00,370.38 245.00,349.96 270.00,330.17 295.00,311.12 320.00,292.92 345.00,275.62 370.00,259.28 395.00,243.91 420.00,229.53 445.00,216.14 470.00,203.71 495.00,192.23 520.00,181.66 545.00,171.98 570.00,163.14 595.00,155.12 620.00,147.88 645.00,141.39 670.00,135.60 695.00,130.51 720.00,126.08 745.00,122.28 770.00,119.11 795.00,116.53 820.00,114.54 845.00,113.13 870.00,112.28 895.00,112.00" fill="none" stroke="#176b91" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="150.00" y1="78.00" x2="173.00" y2="78.00" stroke="#176b91" stroke-width="4"/>
+<text x="180.00" y="83.00" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#203249" >True dip 45°</text>
+<circle cx="395.00" cy="243.91" r="5" fill="#a34e19" stroke="#fff" stroke-width="1"/>
+<line x1="525.00" y1="78.00" x2="548.00" y2="78.00" stroke="#a34e19" stroke-width="4"/>
+<text x="555.00" y="83.00" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#203249" >30° → 26.6°</text>
+<text x="480.00" y="566.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#53677a" >tan δapp = tan δ · sin α</text>
+</svg>

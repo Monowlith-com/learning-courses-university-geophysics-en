@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Event counts and catalogue threshold</title>
+<desc id="desc">In the synthetic 30-day windows, counts for M ≥ 3 increase from 40 to 60, but for M ≥ 4 only from 12 to 13. Threshold choice changes the result.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<text x="480.00" y="53.00" font-family="Arial, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#203249" >Event counts and catalogue threshold</text>
+<line x1="320.00" y1="113.00" x2="320.00" y2="448.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="320.00" y="473.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#203249" >0</text>
+<line x1="462.50" y1="113.00" x2="462.50" y2="448.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="462.50" y="473.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#203249" >16.25</text>
+<line x1="605.00" y1="113.00" x2="605.00" y2="448.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="605.00" y="473.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#203249" >32.5</text>
+<line x1="747.50" y1="113.00" x2="747.50" y2="448.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="747.50" y="473.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#203249" >48.75</text>
+<line x1="890.00" y1="113.00" x2="890.00" y2="448.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="890.00" y="473.00" font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" fill="#203249" >65</text>
+<line x1="320.00" y1="112.00" x2="320.00" y2="448.00" stroke="#203249" stroke-width="2"/>
+<text x="306.00" y="169.04" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >M ≥ 3: window 1</text>
+<rect x="320.00" y="143.54" width="350.77" height="45.00" rx="3" fill="#176b91" stroke="none" stroke-width="1"/>
+<text x="660.77" y="172.04" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="end" fill="#fff" >40</text>
+<text x="306.00" y="246.29" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >M ≥ 3: window 2</text>
+<rect x="320.00" y="220.79" width="526.15" height="45.00" rx="3" fill="#a34e19" stroke="none" stroke-width="1"/>
+<text x="836.15" y="249.29" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="end" fill="#fff" >60</text>
+<text x="306.00" y="323.54" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >M ≥ 4: window 1</text>
+<rect x="320.00" y="298.04" width="105.23" height="45.00" rx="3" fill="#176b91" stroke="none" stroke-width="1"/>
+<text x="415.23" y="326.54" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="end" fill="#fff" >12</text>
+<text x="306.00" y="400.79" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >M ≥ 4: window 2</text>
+<rect x="320.00" y="375.29" width="114.00" height="45.00" rx="3" fill="#a34e19" stroke="none" stroke-width="1"/>
+<text x="424.00" y="403.79" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="end" fill="#fff" >13</text>
+<text x="605.00" y="507.00" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#203249" >Events per 30 days</text>
+<text x="480.00" y="566.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#53677a" >Different detection conditions are possible</text>
+</svg>

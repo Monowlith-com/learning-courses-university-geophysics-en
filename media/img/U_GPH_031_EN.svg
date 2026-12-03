@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Regularisation shifts the model estimate</title>
+<desc id="desc">For λ = 1, m = 4; for λ = 2, m = 2.8. The independent test value 4.2 favours λ = 1 over λ = 2 in this example.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<text x="480.00" y="53.00" font-family="Arial, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#203249" >Regularisation shifts the model estimate</text>
+<line x1="145.00" y1="112.00" x2="145.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="145.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >0</text>
+<line x1="332.50" y1="112.00" x2="332.50" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="332.50" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >0.75</text>
+<line x1="520.00" y1="112.00" x2="520.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="520.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >1.5</text>
+<line x1="707.50" y1="112.00" x2="707.50" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="707.50" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >2.25</text>
+<line x1="895.00" y1="112.00" x2="895.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="895.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >3</text>
+<line x1="145.00" y1="434.00" x2="895.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="440.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >2</text>
+<line x1="145.00" y1="353.50" x2="895.00" y2="353.50" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="359.50" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >3</text>
+<line x1="145.00" y1="273.00" x2="895.00" y2="273.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="279.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >4</text>
+<line x1="145.00" y1="192.50" x2="895.00" y2="192.50" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="198.50" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >5</text>
+<line x1="145.00" y1="112.00" x2="895.00" y2="112.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="118.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >6</text>
+<line x1="145.00" y1="112.00" x2="145.00" y2="434.00" stroke="#203249" stroke-width="2"/>
+<line x1="145.00" y1="434.00" x2="895.00" y2="434.00" stroke="#203249" stroke-width="2"/>
+<text x="520.00" y="496.00" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#203249" >Regularisation weight λ</text>
+<text x="33.00" y="273.00" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#203249" transform="rotate(-90 33 273.0)">Model parameter m</text>
+<polyline points="145.00,112.00 157.50,112.80 170.00,115.19 182.50,119.09 195.00,124.38 207.50,130.94 220.00,138.59 232.50,147.14 245.00,156.41 257.50,166.22 270.00,176.40 282.50,186.78 295.00,197.24 307.50,207.64 320.00,217.89 332.50,227.92 345.00,237.66 357.50,247.06 370.00,256.10 382.50,264.75 395.00,273.00 407.50,280.85 420.00,288.30 432.50,295.36 445.00,302.03 457.50,308.34 470.00,314.30 482.50,319.92 495.00,325.22 507.50,330.21 520.00,334.92 532.50,339.36 545.00,343.55 557.50,347.50 570.00,351.22 582.50,354.74 595.00,358.06 607.50,361.19 620.00,364.15 632.50,366.95 645.00,369.60 657.50,372.11 670.00,374.48 682.50,376.73 695.00,378.86 707.50,380.89 720.00,382.81 732.50,384.63 745.00,386.37 757.50,388.02 770.00,389.59 782.50,391.08 795.00,392.51 807.50,393.86 820.00,395.16 832.50,396.39 845.00,397.57 857.50,398.70 870.00,399.78 882.50,400.81 895.00,401.80" fill="none" stroke="#176b91" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="150.00" y1="78.00" x2="173.00" y2="78.00" stroke="#176b91" stroke-width="4"/>
+<text x="180.00" y="83.00" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#203249" >m = (6 + 2λ²)/(1 + λ²)</text>
+<polyline points="145.00,256.90 895.00,256.90" fill="none" stroke="#a34e19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="145.00" cy="256.90" r="5" fill="#a34e19" stroke="#fff" stroke-width="1"/>
+<circle cx="895.00" cy="256.90" r="5" fill="#a34e19" stroke="#fff" stroke-width="1"/>
+<line x1="525.00" y1="78.00" x2="548.00" y2="78.00" stroke="#a34e19" stroke-width="4"/>
+<text x="555.00" y="83.00" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#203249" >Independent test value</text>
+<text x="480.00" y="566.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#53677a" >d = 6; reference model m₀ = 2</text>
+</svg>

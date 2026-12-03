@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Rossby number and spatial scale</title>
+<desc id="desc">For U = 0.20 m/s and |f| = 10⁻⁴ s⁻¹, Ro falls from 20 to 0.02 as the length scale increases from 100 m to 100 km.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<text x="480.00" y="53.00" font-family="Arial, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#203249" >Rossby number and spatial scale</text>
+<line x1="145.00" y1="112.00" x2="145.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="145.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >2</text>
+<line x1="395.00" y1="112.00" x2="395.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="395.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >3</text>
+<line x1="645.00" y1="112.00" x2="645.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="645.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >4</text>
+<line x1="895.00" y1="112.00" x2="895.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="895.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >5</text>
+<line x1="145.00" y1="434.00" x2="895.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="440.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >-2</text>
+<line x1="145.00" y1="353.50" x2="895.00" y2="353.50" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="359.50" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >-1</text>
+<line x1="145.00" y1="273.00" x2="895.00" y2="273.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="279.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >0</text>
+<line x1="145.00" y1="192.50" x2="895.00" y2="192.50" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="198.50" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >1</text>
+<line x1="145.00" y1="112.00" x2="895.00" y2="112.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="118.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >2</text>
+<line x1="145.00" y1="112.00" x2="145.00" y2="434.00" stroke="#203249" stroke-width="2"/>
+<line x1="145.00" y1="434.00" x2="895.00" y2="434.00" stroke="#203249" stroke-width="2"/>
+<text x="520.00" y="496.00" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#203249" >log₁₀(L / m)</text>
+<text x="33.00" y="273.00" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#203249" transform="rotate(-90 33 273.0)">log₁₀(Ro)</text>
+<polyline points="145.00,168.27 895.00,409.77" fill="none" stroke="#176b91" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="145.00" cy="168.27" r="5" fill="#176b91" stroke="#fff" stroke-width="1"/>
+<circle cx="895.00" cy="409.77" r="5" fill="#176b91" stroke="#fff" stroke-width="1"/>
+<line x1="150.00" y1="78.00" x2="173.00" y2="78.00" stroke="#176b91" stroke-width="4"/>
+<text x="180.00" y="83.00" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#203249" >Ro = 2000 m/L</text>
+<polyline points="145.00,273.00 895.00,273.00" fill="none" stroke="#a34e19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="145.00" cy="273.00" r="5" fill="#a34e19" stroke="#fff" stroke-width="1"/>
+<circle cx="895.00" cy="273.00" r="5" fill="#a34e19" stroke="#fff" stroke-width="1"/>
+<line x1="525.00" y1="78.00" x2="548.00" y2="78.00" stroke="#a34e19" stroke-width="4"/>
+<text x="555.00" y="83.00" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#203249" >Ro = 1</text>
+<text x="480.00" y="531.00" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#203249" >100 m: Ro = 20   |   100 km: Ro = 0.02</text>
+<text x="480.00" y="566.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#53677a" >Both axes logarithmic; Ro = 1 as a reference</text>
+</svg>

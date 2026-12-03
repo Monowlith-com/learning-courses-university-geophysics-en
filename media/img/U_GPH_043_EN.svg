@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Stress relaxation in the Maxwell model</title>
+<desc id="desc">For η = 10¹⁹ Pa s and μ = 30 GPa, the Maxwell time is about 10.6 years; about 91% of stress remains after one year and about 6% after 30 years.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<text x="480.00" y="53.00" font-family="Arial, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#203249" >Stress relaxation in the Maxwell model</text>
+<line x1="145.00" y1="112.00" x2="145.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="145.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >0</text>
+<line x1="332.50" y1="112.00" x2="332.50" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="332.50" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >7.5</text>
+<line x1="520.00" y1="112.00" x2="520.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="520.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >15</text>
+<line x1="707.50" y1="112.00" x2="707.50" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="707.50" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >22.5</text>
+<line x1="895.00" y1="112.00" x2="895.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="895.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >30</text>
+<line x1="145.00" y1="434.00" x2="895.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="440.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >0</text>
+<line x1="145.00" y1="353.50" x2="895.00" y2="353.50" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="359.50" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >25</text>
+<line x1="145.00" y1="273.00" x2="895.00" y2="273.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="279.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >50</text>
+<line x1="145.00" y1="192.50" x2="895.00" y2="192.50" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="198.50" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >75</text>
+<line x1="145.00" y1="112.00" x2="895.00" y2="112.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="118.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >100</text>
+<line x1="145.00" y1="112.00" x2="145.00" y2="434.00" stroke="#203249" stroke-width="2"/>
+<line x1="145.00" y1="434.00" x2="895.00" y2="434.00" stroke="#203249" stroke-width="2"/>
+<text x="520.00" y="496.00" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#203249" >Time (years)</text>
+<text x="33.00" y="273.00" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#203249" transform="rotate(-90 33 273.0)">Remaining stress (%)</text>
+<polyline points="145.00,112.00 157.50,126.84 170.00,140.99 182.50,154.49 195.00,167.37 207.50,179.65 220.00,191.37 232.50,202.55 245.00,213.21 257.50,223.39 270.00,233.09 282.50,242.35 295.00,251.18 307.50,259.60 320.00,267.64 332.50,275.30 345.00,282.61 357.50,289.59 370.00,296.24 382.50,302.59 395.00,308.64 407.50,314.42 420.00,319.93 432.50,325.19 445.00,330.20 457.50,334.98 470.00,339.54 482.50,343.90 495.00,348.05 507.50,352.01 520.00,355.79 532.50,359.39 545.00,362.83 557.50,366.11 570.00,369.23 582.50,372.22 595.00,375.06 607.50,377.78 620.00,380.37 632.50,382.84 645.00,385.20 657.50,387.45 670.00,389.59 682.50,391.64 695.00,393.59 707.50,395.45 720.00,397.23 732.50,398.92 745.00,400.54 757.50,402.08 770.00,403.55 782.50,404.95 795.00,406.29 807.50,407.57 820.00,408.79 832.50,409.95 845.00,411.06 857.50,412.11 870.00,413.12 882.50,414.08 895.00,415.00" fill="none" stroke="#176b91" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="150.00" y1="78.00" x2="173.00" y2="78.00" stroke="#176b91" stroke-width="4"/>
+<text x="180.00" y="83.00" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#203249" >τM ≈ 10.6 years</text>
+<circle cx="170.00" cy="140.99" r="5" fill="#a34e19" stroke="#fff" stroke-width="1"/>
+<circle cx="895.00" cy="415.00" r="5" fill="#a34e19" stroke="#fff" stroke-width="1"/>
+<line x1="525.00" y1="78.00" x2="548.00" y2="78.00" stroke="#a34e19" stroke-width="4"/>
+<text x="555.00" y="83.00" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#203249" >1 and 30 years</text>
+<text x="480.00" y="566.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#53677a" >Fixed strain, single Maxwell element</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Independent test of two model predictions</title>
+<desc id="desc">The models predict 4.4 and 4.8 s. The independent pick of 4.65 ± 0.15 s reaches the second model at the upper interval limit. Discrimination remains limited.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<text x="480.00" y="53.00" font-family="Arial, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#203249" >Independent test of two model predictions</text>
+<line x1="310.00" y1="130.00" x2="310.00" y2="440.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="310.00" y="466.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >4.2</text>
+<line x1="455.00" y1="130.00" x2="455.00" y2="440.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="455.00" y="466.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >4.4</text>
+<line x1="600.00" y1="130.00" x2="600.00" y2="440.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="600.00" y="466.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >4.6</text>
+<line x1="745.00" y1="130.00" x2="745.00" y2="440.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="745.00" y="466.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >4.8</text>
+<line x1="890.00" y1="130.00" x2="890.00" y2="440.00" stroke="#dce4e9" stroke-width="1"/>
+<text x="890.00" y="466.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >5</text>
+<text x="298.00" y="180.00" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#203249" >Model A</text>
+<line x1="455.00" y1="175.00" x2="455.00" y2="175.00" stroke="#176b91" stroke-width="4"/>
+<line x1="455.00" y1="162.00" x2="455.00" y2="188.00" stroke="#176b91" stroke-width="3"/>
+<line x1="455.00" y1="162.00" x2="455.00" y2="188.00" stroke="#176b91" stroke-width="3"/>
+<circle cx="455.00" cy="175.00" r="7" fill="#176b91" stroke="#fff" stroke-width="1"/>
+<text x="455.00" y="152.00" font-family="Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#176b91" >4.4</text>
+<text x="298.00" y="270.00" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#203249" >Model B</text>
+<line x1="745.00" y1="265.00" x2="745.00" y2="265.00" stroke="#a34e19" stroke-width="4"/>
+<line x1="745.00" y1="252.00" x2="745.00" y2="278.00" stroke="#a34e19" stroke-width="3"/>
+<line x1="745.00" y1="252.00" x2="745.00" y2="278.00" stroke="#a34e19" stroke-width="3"/>
+<circle cx="745.00" cy="265.00" r="7" fill="#a34e19" stroke="#fff" stroke-width="1"/>
+<text x="745.00" y="242.00" font-family="Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#a34e19" >4.8</text>
+<text x="298.00" y="360.00" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="end" fill="#203249" >Independent pick</text>
+<line x1="527.50" y1="355.00" x2="745.00" y2="355.00" stroke="#16766c" stroke-width="4"/>
+<line x1="527.50" y1="342.00" x2="527.50" y2="368.00" stroke="#16766c" stroke-width="3"/>
+<line x1="745.00" y1="342.00" x2="745.00" y2="368.00" stroke="#16766c" stroke-width="3"/>
+<circle cx="636.25" cy="355.00" r="7" fill="#16766c" stroke="#fff" stroke-width="1"/>
+<text x="636.25" y="332.00" font-family="Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle" fill="#16766c" >4.65 ± 0.15</text>
+<line x1="310.00" y1="440.00" x2="890.00" y2="440.00" stroke="#203249" stroke-width="2"/>
+<text x="600.00" y="502.00" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#203249" >Travel time (s)</text>
+<text x="480.00" y="566.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#53677a" >Do not use the test station for fitting the models</text>
+</svg>

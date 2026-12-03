@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Poisson model of an exceedance</title>
+<desc id="desc">For a synthetic constant Poisson rate of 0.01 per year, the probability of at least one event over 50 years is about 39.3%.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<text x="480.00" y="53.00" font-family="Arial, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#203249" >Poisson model of an exceedance</text>
+<line x1="145.00" y1="112.00" x2="145.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="145.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >0</text>
+<line x1="332.50" y1="112.00" x2="332.50" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="332.50" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >25</text>
+<line x1="520.00" y1="112.00" x2="520.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="520.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >50</text>
+<line x1="707.50" y1="112.00" x2="707.50" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="707.50" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >75</text>
+<line x1="895.00" y1="112.00" x2="895.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="895.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >100</text>
+<line x1="145.00" y1="434.00" x2="895.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="440.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >0</text>
+<line x1="145.00" y1="353.50" x2="895.00" y2="353.50" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="359.50" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >25</text>
+<line x1="145.00" y1="273.00" x2="895.00" y2="273.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="279.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >50</text>
+<line x1="145.00" y1="192.50" x2="895.00" y2="192.50" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="198.50" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >75</text>
+<line x1="145.00" y1="112.00" x2="895.00" y2="112.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="118.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >100</text>
+<line x1="145.00" y1="112.00" x2="145.00" y2="434.00" stroke="#203249" stroke-width="2"/>
+<line x1="145.00" y1="434.00" x2="895.00" y2="434.00" stroke="#203249" stroke-width="2"/>
+<text x="520.00" y="496.00" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#203249" >Time interval (years)</text>
+<text x="33.00" y="273.00" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#203249" transform="rotate(-90 33 273.0)">Probability of at least one event (%)</text>
+<polyline points="145.00,434.00 152.50,430.80 160.00,427.62 167.50,424.48 175.00,421.37 182.50,418.30 190.00,415.25 197.50,412.23 205.00,409.24 212.50,406.29 220.00,403.36 227.50,400.46 235.00,397.59 242.50,394.75 250.00,391.93 257.50,389.15 265.00,386.39 272.50,383.66 280.00,380.96 287.50,378.28 295.00,375.63 302.50,373.01 310.00,370.41 317.50,367.84 325.00,365.29 332.50,362.77 340.00,360.28 347.50,357.81 355.00,355.36 362.50,352.94 370.00,350.54 377.50,348.17 385.00,345.82 392.50,343.49 400.00,341.19 407.50,338.91 415.00,336.65 422.50,334.42 430.00,332.20 437.50,330.01 445.00,327.84 452.50,325.70 460.00,323.57 467.50,321.46 475.00,319.38 482.50,317.32 490.00,315.27 497.50,313.25 505.00,311.25 512.50,309.27 520.00,307.30 527.50,305.36 535.00,303.44 542.50,301.53 550.00,299.64 557.50,297.78 565.00,295.93 572.50,294.10 580.00,292.29 587.50,290.49 595.00,288.72 602.50,286.96 610.00,285.22 617.50,283.49 625.00,281.79 632.50,280.10 640.00,278.43 647.50,276.77 655.00,275.13 662.50,273.51 670.00,271.90 677.50,270.31 685.00,268.73 692.50,267.17 700.00,265.63 707.50,264.10 715.00,262.59 722.50,261.09 730.00,259.61 737.50,258.14 745.00,256.68 752.50,255.24 760.00,253.82 767.50,252.41 775.00,251.01 782.50,249.63 790.00,248.26 797.50,246.90 805.00,245.56 812.50,244.23 820.00,242.92 827.50,241.61 835.00,240.32 842.50,239.05 850.00,237.78 857.50,236.53 865.00,235.29 872.50,234.06 880.00,232.85 887.50,231.65 895.00,230.46" fill="none" stroke="#176b91" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="150.00" y1="78.00" x2="173.00" y2="78.00" stroke="#176b91" stroke-width="4"/>
+<text x="180.00" y="83.00" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#203249" >ν = 0.01 per year</text>
+<circle cx="520.00" cy="307.30" r="5" fill="#a34e19" stroke="#fff" stroke-width="1"/>
+<line x1="525.00" y1="78.00" x2="548.00" y2="78.00" stroke="#a34e19" stroke-width="4"/>
+<text x="555.00" y="83.00" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#203249" >50 years: 39.3%</text>
+<text x="480.00" y="566.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#53677a" >Model assumption, not a site-specific hazard forecast</text>
+</svg>

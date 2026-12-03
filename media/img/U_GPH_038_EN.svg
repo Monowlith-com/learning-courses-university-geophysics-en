@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Nonlinear inversion and local tangent</title>
+<desc id="desc">The tangent at m = 2 reaches d = 9 at m = 3.25. The nonlinear prediction there is 10.5625; the local approximation must be checked again.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<text x="480.00" y="53.00" font-family="Arial, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#203249" >Nonlinear inversion and local tangent</text>
+<line x1="145.00" y1="112.00" x2="145.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="145.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >0</text>
+<line x1="332.50" y1="112.00" x2="332.50" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="332.50" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >1</text>
+<line x1="520.00" y1="112.00" x2="520.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="520.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >2</text>
+<line x1="707.50" y1="112.00" x2="707.50" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="707.50" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >3</text>
+<line x1="895.00" y1="112.00" x2="895.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="895.00" y="463.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#203249" >4</text>
+<line x1="145.00" y1="434.00" x2="895.00" y2="434.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="440.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >0</text>
+<line x1="145.00" y1="353.50" x2="895.00" y2="353.50" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="359.50" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >4</text>
+<line x1="145.00" y1="273.00" x2="895.00" y2="273.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="279.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >8</text>
+<line x1="145.00" y1="192.50" x2="895.00" y2="192.50" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="198.50" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >12</text>
+<line x1="145.00" y1="112.00" x2="895.00" y2="112.00" stroke="#d7e0e6" stroke-width="1"/>
+<text x="133.00" y="118.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="end" fill="#203249" >16</text>
+<line x1="145.00" y1="112.00" x2="145.00" y2="434.00" stroke="#203249" stroke-width="2"/>
+<line x1="145.00" y1="434.00" x2="895.00" y2="434.00" stroke="#203249" stroke-width="2"/>
+<text x="520.00" y="496.00" font-family="Arial, sans-serif" font-size="20" font-weight="400" text-anchor="middle" fill="#203249" >Model parameter m</text>
+<text x="33.00" y="273.00" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#203249" transform="rotate(-90 33 273.0)">Prediction f(m)</text>
+<polyline points="145.00,434.00 154.38,433.95 163.75,433.80 173.12,433.55 182.50,433.19 191.88,432.74 201.25,432.19 210.62,431.53 220.00,430.78 229.38,429.92 238.75,428.97 248.12,427.91 257.50,426.75 266.88,425.50 276.25,424.14 285.62,422.68 295.00,421.12 304.38,419.46 313.75,417.70 323.12,415.84 332.50,413.88 341.88,411.81 351.25,409.65 360.62,407.38 370.00,405.02 379.38,402.55 388.75,399.99 398.12,397.32 407.50,394.56 416.88,391.69 426.25,388.72 435.62,385.65 445.00,382.48 454.38,379.21 463.75,375.84 473.12,372.37 482.50,368.80 491.88,365.12 501.25,361.35 510.62,357.47 520.00,353.50 529.38,349.42 538.75,345.25 548.12,340.97 557.50,336.59 566.88,332.12 576.25,327.54 585.62,322.86 595.00,318.08 604.38,313.20 613.75,308.22 623.12,303.14 632.50,297.95 641.88,292.67 651.25,287.29 660.62,281.80 670.00,276.22 679.38,270.53 688.75,264.75 698.12,258.86 707.50,252.88 716.88,246.79 726.25,240.60 735.62,234.31 745.00,227.92 754.38,221.43 763.75,214.84 773.12,208.15 782.50,201.36 791.88,194.46 801.25,187.47 810.62,180.37 820.00,173.18 829.38,165.88 838.75,158.49 848.12,150.99 857.50,143.39 866.88,135.70 876.25,127.90 885.62,120.00 895.00,112.00" fill="none" stroke="#176b91" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="150.00" y1="78.00" x2="173.00" y2="78.00" stroke="#176b91" stroke-width="4"/>
+<text x="180.00" y="83.00" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#203249" >f(m) = m²</text>
+<polyline points="332.50,434.00 895.00,192.50" fill="none" stroke="#a34e19" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="332.50" cy="434.00" r="5" fill="#a34e19" stroke="#fff" stroke-width="1"/>
+<circle cx="895.00" cy="192.50" r="5" fill="#a34e19" stroke="#fff" stroke-width="1"/>
+<line x1="525.00" y1="78.00" x2="548.00" y2="78.00" stroke="#a34e19" stroke-width="4"/>
+<text x="555.00" y="83.00" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#203249" >Tangent at m = 2</text>
+<polyline points="145.00,252.88 895.00,252.88" fill="none" stroke="#53677a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="145.00" cy="252.88" r="5" fill="#53677a" stroke="#fff" stroke-width="1"/>
+<circle cx="895.00" cy="252.88" r="5" fill="#53677a" stroke="#fff" stroke-width="1"/>
+<line x1="150.00" y1="99.00" x2="173.00" y2="99.00" stroke="#53677a" stroke-width="4"/>
+<text x="180.00" y="104.00" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#203249" >Observation d = 9</text>
+<circle cx="754.38" cy="221.43" r="5" fill="#16766c" stroke="#fff" stroke-width="1"/>
+<line x1="525.00" y1="99.00" x2="548.00" y2="99.00" stroke="#16766c" stroke-width="4"/>
+<text x="555.00" y="104.00" font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="start" fill="#203249" >New model value</text>
+<text x="480.00" y="566.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#53677a" >Positive branch; negative branch is also possible</text>
+</svg>

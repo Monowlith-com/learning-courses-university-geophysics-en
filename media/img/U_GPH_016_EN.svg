@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-labelledby="title desc">
+<title id="title">Tensile stress and elastic strain</title>
+<desc id="desc">The tensile force produces a stress of 2.5 MPa, an elastic strain of 10⁻⁴ and an extension of 10 µm over a length of 0.10 m.</desc>
+<rect width="960" height="600" fill="#fff"/>
+<text x="480.00" y="53.00" font-family="Arial, sans-serif" font-size="26" font-weight="600" text-anchor="middle" fill="#203249" >Tensile stress and elastic strain</text>
+<rect x="33.00" y="210.00" width="200.00" height="150.00" rx="12" fill="#e6eef4" stroke="#176b91" stroke-width="2"/>
+<text x="133.00" y="244.00" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#203249" >Force / area</text>
+<text x="133.00" y="310.00" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#203249" >5 kN / 0.002 m²</text>
+<line x1="236.00" y1="285.00" x2="261.00" y2="285.00" stroke="#53677a" stroke-width="3"/>
+<polygon points="261.00,285.00 249.72,291.46 249.72,278.54" fill="#53677a"/>
+<rect x="264.00" y="210.00" width="200.00" height="150.00" rx="12" fill="#e6eef4" stroke="#176b91" stroke-width="2"/>
+<text x="364.00" y="244.00" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#203249" >Stress</text>
+<text x="364.00" y="310.00" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#203249" >2.5 MPa</text>
+<line x1="467.00" y1="285.00" x2="492.00" y2="285.00" stroke="#53677a" stroke-width="3"/>
+<polygon points="492.00,285.00 480.72,291.46 480.72,278.54" fill="#53677a"/>
+<rect x="495.00" y="210.00" width="200.00" height="150.00" rx="12" fill="#e6eef4" stroke="#176b91" stroke-width="2"/>
+<text x="595.00" y="244.00" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#203249" >Strain</text>
+<text x="595.00" y="310.00" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#203249" >σ / E = 0.0001</text>
+<line x1="698.00" y1="285.00" x2="723.00" y2="285.00" stroke="#53677a" stroke-width="3"/>
+<polygon points="723.00,285.00 711.72,291.46 711.72,278.54" fill="#53677a"/>
+<rect x="726.00" y="210.00" width="200.00" height="150.00" rx="12" fill="#e3f2ed" stroke="#16766c" stroke-width="2"/>
+<text x="826.00" y="244.00" font-family="Arial, sans-serif" font-size="19" font-weight="600" text-anchor="middle" fill="#203249" >Extension</text>
+<text x="826.00" y="310.00" font-family="Arial, sans-serif" font-size="19" font-weight="400" text-anchor="middle" fill="#203249" >L = 0.10 m: 10 µm</text>
+<text x="480.00" y="566.00" font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="middle" fill="#53677a" >Linear elasticity; E = 25 GPa</text>
+</svg>
